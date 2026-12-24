@@ -29,6 +29,8 @@
   .text p { margin:0; font-size:17px; }
   .made { color:var(--sub); }
   footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--sub); font-size:14px; }
+  .models { margin:0 0 8px; }
+  .day { margin-top:28px; }
   a { color:inherit; }
   video:focus-visible, a:focus-visible { outline:2px solid var(--lamp); outline-offset:2px; }
   @media (max-width:760px) { main { padding:28px 16px 40px; } .pair { grid-template-columns:1fr; } h1 { font-size:24px; } }
@@ -39,10 +41,117 @@
   <h1>게임 영상 모음</h1>
 
   <h2>출동 장면</h2>
-  <p class="intro">수사팀을 맞는 곳에 보내면 나오는 장면입니다. 메신저에서 출동을 요청하는 화면부터 이어지고, 소리는 없습니다.</p>
+  <p class="intro">수사팀을 보내면 나오는 장면입니다. 영상에는 소리가 없고, 게임에서는 장소에 맞는 소리가 함께 나옵니다.</p>
 
-  <section class="final">
-    <h3>완성본</h3>
+  <section class="final" id="places">
+    <h3>완성본: 장소마다 다른 장면</h3>
+    <p class="intro">지도에서 고른 곳에 따라 배경과 살피는 곳이 달라집니다. 시신은 공업용 비닐로 감쌌고, 카메라가 손전등이 비추는 쪽을 따라 움직입니다. 제작: 클로드 + GPT</p>
+    <h3 class="day">첫째 날 후보</h3>
+    <div class="pair">
+      <article>
+        <video controls playsinline preload="none" poster="place_b7.jpg" src="place_b7.mp4" aria-label="화봉 선박 정비소 발견 영상"></video>
+        <div class="text">
+          <h4>화봉 선박 정비소</h4>
+          <p class="made">발견</p>
+          <p>받침목 위에 올린 배를 비추고, 배 밑을 살핍니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_b2.jpg" src="place_b2.mp4" aria-label="화봉 수산물 창고 헛걸음 영상"></video>
+        <div class="text">
+          <h4>화봉 수산물 창고</h4>
+          <p class="made">헛걸음</p>
+          <p>스티로폼 상자와 쌓인 어상자를 비추고, 젖은 바닥을 살핍니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_b3.jpg" src="place_b3.mp4" aria-label="강변 보트 수리점 헛걸음 영상"></video>
+        <div class="text">
+          <h4>강변 보트 수리점</h4>
+          <p class="made">헛걸음</p>
+          <p>덮개를 씌운 배와 작업대를 비추고, 배 밑을 살핍니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_b5.jpg" src="place_b5.mp4" aria-label="대성 폐선 해체장 헛걸음 영상"></video>
+        <div class="text">
+          <h4>대성 폐선 해체장</h4>
+          <p class="made">헛걸음</p>
+          <p>녹슨 선체와 드럼통을 비추고, 잘려 나간 옆구리 안을 살핍니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_c6.jpg" src="place_c6.mp4" aria-label="화봉 차량 정비소 헛걸음 영상"></video>
+        <div class="text">
+          <h4>화봉 차량 정비소</h4>
+          <p class="made">헛걸음</p>
+          <p>리프트에 올린 승용차와 기둥을 비추고, 그 아래 바닥을 살핍니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_c8.jpg" src="place_c8.mp4" aria-label="강변 유람선 선착장 헛걸음 영상"></video>
+        <div class="text">
+          <h4>강변 유람선 선착장</h4>
+          <p class="made">헛걸음</p>
+          <p>구명조끼 보관함을 비추고, 긴 의자 밑을 살핍니다.</p>
+        </div>
+      </article>
+    </div>
+    <h3 class="day">둘째 날 후보</h3>
+    <div class="pair">
+      <article>
+        <video controls playsinline preload="none" poster="place_k6.jpg" src="place_k6.mp4" aria-label="화봉 대형 폐차장 발견 영상"></video>
+        <div class="text">
+          <h4>화봉 대형 폐차장</h4>
+          <p class="made">발견</p>
+          <p>컨테이너와 큰 바퀴를 비추고, 차 밑을 살핍니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_k2.jpg" src="place_k2.mp4" aria-label="철길 화물차 정비 공장 헛걸음 영상"></video>
+        <div class="text">
+          <h4>철길 화물차 정비 공장</h4>
+          <p class="made">헛걸음</p>
+          <p>v9의 배경을 그대로 쓴 장면입니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_j4.jpg" src="place_j4.mp4" aria-label="대형차 해체 공장 헛걸음 영상"></video>
+        <div class="text">
+          <h4>대형차 해체 공장</h4>
+          <p class="made">헛걸음</p>
+          <p>쇠사슬에 매단 바퀴 축을 비추고, 쌓아 둔 바퀴 뒤를 살핍니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_l3.jpg" src="place_l3.mp4" aria-label="중장비 대여소 헛걸음 영상"></video>
+        <div class="text">
+          <h4>중장비 대여소</h4>
+          <p class="made">헛걸음</p>
+          <p>굴착기와 공기 압축기를 비추고, 궤도 옆 바닥을 살핍니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_l5.jpg" src="place_l5.mp4" aria-label="화봉 고철 처리장 헛걸음 영상"></video>
+        <div class="text">
+          <h4>화봉 고철 처리장</h4>
+          <p class="made">헛걸음</p>
+          <p>눌러서 묶은 고철 더미를 비추고, 더미 사이를 살핍니다.</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="place_l8.jpg" src="place_l8.mp4" aria-label="철길 승용차 폐차장 헛걸음 영상"></video>
+        <div class="text">
+          <h4>철길 승용차 폐차장</h4>
+          <p class="made">헛걸음</p>
+          <p>폐차들을 비추고, 차 뒤 진흙 바닥을 살핍니다.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h3>장소를 나누기 전 판</h3>
     <article>
       <video controls playsinline preload="metadata" poster="v9.jpg" src="v9.mp4" aria-label="v9 영상"></video>
       <div class="text">
@@ -87,7 +196,10 @@
     </article>
   </section>
 
-  <footer>출동 장면 속 신발 모델: <a href="https://sketchfab.com/3d-models/46f13865d272442e95295884206afeb2">PB135 Shoe Hi</a>, SCANIMAT, <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a>, 색을 고쳐 사용</footer>
+  <footer>
+  <p class="models">장소별 장면 속 모델(모두 <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a>, 색을 고치고 일부를 잘라 사용): <a href="https://sketchfab.com/3d-models/9d49bea56f3049dbb952b2eede39e91d">Columbia River Gill Net Boat</a>, Seth Hamer · <a href="https://sketchfab.com/3d-models/c785b55867114028b592d5fbf0089d33">Boat with Paddles</a>, Friederike Gröpler · <a href="https://sketchfab.com/3d-models/2c603cab67f447d1b8ec8c9f45a30f36">Boat09</a>, grs · <a href="https://sketchfab.com/3d-models/9f43ac852cc5423d8d26badd131d0259">Old cooling unit</a>, mik.a. · <a href="https://sketchfab.com/3d-models/abfa2cf5257b499abfe717c24d49f81c">Rusted Carwreck</a>, laszlog · <a href="https://sketchfab.com/3d-models/0323b1df8d364c5e9227489b8c0cbcda">RandomLab 020 Abandoned VOLVO</a>, rajatonvimma · <a href="https://sketchfab.com/3d-models/0e44906698d74142a58cd90addbba927">RUSTY TRUCK</a>, randombug · <a href="https://sketchfab.com/3d-models/cd9a5677626f4b648a4a3b1e0d9ca5b9">Truck Trailer</a>, cmitche1 · <a href="https://sketchfab.com/3d-models/0d8ffd5078ca428cb4d7f737f1f836c8">Chatham Dockyard Winch 1</a>, artfletch · <a href="https://sketchfab.com/3d-models/c573303be1f04e0c94cfa245c2f2ddcf">Construction truck</a>, Montassar-f · <a href="https://sketchfab.com/3d-models/e8699f75c5c74eceba6084a0205daba4">Rowing Boat (Yal-6)</a>, Zende</p>
+  <p class="models">장소를 나누기 전 판 속 신발 모델: <a href="https://sketchfab.com/3d-models/46f13865d272442e95295884206afeb2">PB135 Shoe Hi</a>, SCANIMAT, <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a>, 색을 고쳐 사용</p>
+  </footer>
 </main>
 <script>
   // 한 영상을 재생하면 나머지는 멈춘다.

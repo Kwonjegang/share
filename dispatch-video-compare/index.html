@@ -31,6 +31,8 @@
   footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--sub); font-size:14px; }
   .models { margin:0 0 8px; }
   .day { margin-top:28px; }
+  .final h3.cand { color:var(--text); }
+  .final article.cand { border-color:var(--line); }
   a { color:inherit; }
   video:focus-visible, a:focus-visible { outline:2px solid var(--lamp); outline-offset:2px; }
   @media (max-width:760px) { main { padding:28px 16px 40px; } .pair { grid-template-columns:1fr; } h1 { font-size:24px; } }
@@ -46,16 +48,26 @@
   <section class="final" id="places">
     <h3>완성본: 장소마다 다른 장면</h3>
     <p class="intro">지도에서 고른 곳에 따라 시간대와 하는 일이 다릅니다. 손전등은 어두운 세 곳에서만 들고, 나머지는 낮이거나 불이 켜져 있습니다. 제작: 클로드 + GPT</p>
-    <h3 class="day">첫째 날 후보</h3>
+    <h3 class="day">화봉 선박 정비소 (첫째 날 정답)</h3>
+    <article>
+      <video controls playsinline preload="metadata" poster="place_b7.jpg" src="place_b7.mp4" aria-label="화봉 선박 정비소 완성본 17판 영상"></video>
+      <div class="text">
+        <h4>완성본 (17판)</h4>
+        <p class="made">제작: 클로드</p>
+        <p>밤. 손전등을 들고 배 밑을 가린 천막을 걷어 올려 시신을 찾습니다. 손전등을 주먹으로 감아 쥐고 손등이 위로 보입니다.</p>
+      </div>
+    </article>
+    <h3 class="day cand">후보군</h3>
+    <article class="cand">
+      <video controls playsinline preload="metadata" poster="b7_v18.jpg" src="b7_v18.mp4" aria-label="화봉 선박 정비소 후보 18판 영상"></video>
+      <div class="text">
+        <h4>18판</h4>
+        <p class="made">제작: 클로드</p>
+        <p>완성본과 손전등 쥔 손만 다릅니다. 엄지를 손전등 위에 얹고, 손전등이 화면 안쪽을 더 향하며, 팔이 오른쪽 아래에서 들어옵니다.</p>
+      </div>
+    </article>
+    <h3 class="day">첫째 날 나머지 장소</h3>
     <div class="pair">
-      <article>
-        <video controls playsinline preload="none" poster="place_b7.jpg" src="place_b7.mp4" aria-label="화봉 선박 정비소 발견 영상"></video>
-        <div class="text">
-          <h4>화봉 선박 정비소</h4>
-          <p class="made">발견</p>
-          <p>밤. 손전등을 들고 배 밑을 가린 천막을 걷어 올립니다.</p>
-        </div>
-      </article>
       <article>
         <video controls playsinline preload="none" poster="place_b2.jpg" src="place_b2.mp4" aria-label="화봉 수산물 창고 헛걸음 영상"></video>
         <div class="text">
@@ -175,14 +187,6 @@
           <h4>v9</h4>
           <p class="made">제작: 클로드 + GPT</p>
           <p>v5 기반으로 1인칭으로 변경.</p>
-        </div>
-      </article>
-      <article>
-        <video controls playsinline preload="metadata" poster="b7_v18.jpg" src="b7_v18.mp4" aria-label="화봉 선박 정비소 v18 영상"></video>
-        <div class="text">
-          <h4>화봉 선박 정비소 v18</h4>
-          <p class="made">제작: 클로드</p>
-          <p>위 완성본의 화봉 선박 정비소(v17)와 손전등 쥔 손만 다른 판. v17은 주먹으로 감아 쥐고 손등이 위, v18은 엄지를 손전등 위에 얹고 손전등이 화면 안쪽을 더 향하며 팔이 오른쪽 아래에서 들어옴.</p>
         </div>
       </article>
     </div>

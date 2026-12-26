@@ -36,19 +36,29 @@
   a { color:inherit; }
   video:focus-visible, a:focus-visible { outline:2px solid var(--lamp); outline-offset:2px; }
   @media (max-width:760px) { main { padding:28px 16px 40px; } .pair { grid-template-columns:1fr; } h1 { font-size:24px; } }
+  .pager { display:flex; justify-content:center; gap:10px; margin-top:36px; }
+  .pager a { display:flex; align-items:center; justify-content:center; width:48px; height:48px; border:1px solid var(--line); border-radius:6px; background:var(--panel); color:var(--text); font-size:20px; text-decoration:none; }
+  .pager a:hover { border-color:var(--sub); }
+  .pager a[aria-current] { border-color:var(--lamp); color:var(--lamp); font-weight:700; }
+  .page[hidden] { display:none; }
+  .page > h2:first-of-type { margin-top:0; }
+  .how { margin:0 0 28px; padding:0; list-style:none; font-size:17px; }
+  .how li + li { margin-top:6px; }
+  .how b, .form { color:var(--lamp); }
+  .film h3 { margin:36px 0 14px; }
 </style>
 </head>
 <body>
 <main>
   <h1>게임 영상 모음</h1>
 
-  <h2>출동 장면</h2>
-  <p class="intro">수사팀을 보내면 나오는 장면입니다. 화봉 선박 정비소, 강변 선박 도색 공장, 화봉 수산물 창고 완성본에는 게임에서 나는 소리가 들어 있습니다. 나머지 영상에는 소리가 없고, 게임에서는 장소에 맞는 소리가 함께 나옵니다.</p>
+  <div class="page" id="p1">
+  <p class="intro">1페이지: 완성본과 후보</p>
 
+  <h2>출동 장면</h2>
+  <p class="intro">수사팀을 보내면 나오는 장면입니다. 게임에서 나는 소리가 들어 있습니다.</p>
   <section class="final" id="places">
-    <h3>완성본: 장소마다 다른 장면</h3>
-    <p class="intro">지도에서 고른 곳에 따라 시간대와 하는 일이 다릅니다. 손전등은 어두운 네 곳에서만 들고, 나머지는 낮이거나 불이 켜져 있습니다. 제작: 클로드 + GPT</p>
-    <h3 class="day">첫째 날 완성본</h3>
+    <h3>첫째 날 완성본</h3>
     <div class="pair">
       <article>
         <video controls playsinline preload="metadata" poster="place_b7.jpg" src="place_b7.mp4" aria-label="화봉 선박 정비소 완성본 17판 영상, 소리 있음"></video>
@@ -75,7 +85,54 @@
         </div>
       </article>
     </div>
-    <h3 class="day">첫째 날 나머지 장소</h3>
+  </section>
+
+  <section class="credits" id="removed">
+    <h2>수사 제외 장면</h2>
+    <article>
+      <video controls playsinline preload="metadata" poster="case_removed.jpg" src="case_removed.mp4" aria-label="수사 제외 장면 영상"></video>
+      <div class="text">
+        <h4>완성본</h4>
+        <p class="made">제작: 클로드</p>
+        <p>출동에 두 번 실패하면 나오는 장면입니다. 메신저로 사건에서 손을 떼라는 말이 온 뒤, 손이 나타나 책상 위의 수사기록을 가져갑니다. 표지의 사건 번호는 맡고 있던 사건에 맞춰 바뀝니다. 소리가 함께 나옵니다.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="credits">
+    <h2>엔딩 크레딧</h2>
+    <article>
+      <video controls playsinline preload="metadata" poster="credits_v2.jpg" src="credits_v2.mp4" aria-label="엔딩 크레딧 v2 영상"></video>
+      <div class="text">
+        <h4>엔딩 크레딧 v2</h4>
+        <p class="made">제작: 클로드 (게임 속 수사실을 그대로 촬영)</p>
+        <p>창문 앞 서울 야경에서 시작해 방 전체로 천천히 멀어집니다. 팀과 배급을 앞에 두고, 소리 도구·글꼴·사진 표기는 뒤에 두 장으로 묶었습니다. 팀 로고는 후보 중 하나를 임시로 넣었습니다.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 후보군: 완성본이 많아지면 이 section을 통째로 p2 안으로 옮긴다 -->
+  <section class="credits" id="candidates">
+    <h2>후보군</h2>
+    <h3>수사 제외 장면</h3>
+    <article>
+      <video controls playsinline preload="metadata" poster="case_removed_press.jpg" src="case_removed_press.mp4" aria-label="수사 제외 장면 후보 영상"></video>
+      <div class="text">
+        <h4>눌렀다가 끌고 가는 판</h4>
+        <p class="made">제작: 클로드</p>
+        <p>손이 수사기록을 누르고 잠시 멈췄다가, 들지 않고 그대로 끌고 갑니다. 완성본은 들어 올려 가져갑니다.</p>
+      </div>
+    </article>
+  </section>
+  </div>
+
+  <div class="page" id="p2" hidden>
+  <p class="intro">2페이지: 앞으로 만들 것</p>
+
+  <h2>출동 장면</h2>
+  <p class="intro">아직 완성 전인 장면입니다. 아래 영상은 지금까지 나온 판이고 소리가 없습니다.</p>
+  <section>
+    <h3>첫째 날 나머지 장소</h3>
     <div class="pair">
       <article>
         <video controls playsinline preload="none" poster="place_b3.jpg" src="place_b3.mp4" aria-label="강변 보트 수리점 헛걸음 영상"></video>
@@ -102,7 +159,7 @@
         </div>
       </article>
     </div>
-    <h3 class="day">둘째 날 후보</h3>
+    <h3 class="day">둘째 날 장소</h3>
     <div class="pair">
       <article>
         <video controls playsinline preload="none" poster="place_k6.jpg" src="place_k6.mp4" aria-label="화봉 대형 폐차장 발견 영상"></video>
@@ -154,50 +211,141 @@
       </article>
     </div>
   </section>
+  </div>
 
+  <div class="page" id="p3" hidden>
+  <p class="intro">3페이지: 캠코더 필터 비교</p>
 
-  <section class="credits" id="removed">
-    <h2>수사 제외 장면</h2>
-    <article>
-      <video controls playsinline preload="metadata" poster="case_removed.jpg" src="case_removed.mp4" aria-label="수사 제외 장면 영상"></video>
-      <div class="text">
-        <h4>완성본</h4>
-        <p class="made">제작: 클로드</p>
-        <p>출동에 두 번 실패하면 나오는 장면입니다. 메신저로 사건에서 손을 떼라는 말이 온 뒤, 손이 나타나 책상 위의 수사기록을 가져갑니다. 표지의 사건 번호는 맡고 있던 사건에 맞춰 바뀝니다. 소리가 함께 나옵니다.</p>
-      </div>
-    </article>
-    <h3 class="day">후보군</h3>
-    <article>
-      <video controls playsinline preload="metadata" poster="case_removed_press.jpg" src="case_removed_press.mp4" aria-label="수사 제외 장면 후보 영상"></video>
-      <div class="text">
-        <h4>눌렀다가 끌고 가는 판</h4>
-        <p class="made">제작: 클로드</p>
-        <p>손이 수사기록을 누르고 잠시 멈췄다가, 들지 않고 그대로 끌고 갑니다. 완성본은 들어 올려 가져갑니다.</p>
-      </div>
-    </article>
-  </section>
-
-  <section class="credits">
-    <h2>엔딩 크레딧</h2>
-    <article>
-      <video controls playsinline preload="metadata" poster="credits_v2.jpg" src="credits_v2.mp4" aria-label="엔딩 크레딧 v2 영상"></video>
-      <div class="text">
-        <h4>엔딩 크레딧 v2</h4>
-        <p class="made">제작: 클로드 (게임 속 수사실을 그대로 촬영)</p>
-        <p>창문 앞 서울 야경에서 시작해 방 전체로 천천히 멀어집니다. 팀과 배급을 앞에 두고, 소리 도구·글꼴·사진 표기는 뒤에 두 장으로 묶었습니다. 팀 로고는 후보 중 하나를 임시로 넣었습니다.</p>
-      </div>
-    </article>
-  </section>
+  <h2>캠코더 필터 두 가지</h2>
+  <p class="intro">완성본에 필터 두 가지를 각각 입혔습니다. 장면과 길이, 소리는 완성본과 같고 화면만 다릅니다. 둘 다 옛 캠코더처럼 화면이 4:3입니다.</p>
+  <ul class="how">
+    <li><b>1안</b> 낡은 y2k 캠코더. 화면이 거칠고 색이 번집니다. 위쪽 양옆에 테이프, 배터리, 재생 표시와 시간이 나옵니다.</li>
+    <li><b>2안</b> 캠코더로 찍은 영상을 다시 돌려 보는 화면. 색이 따뜻하고 덜 거칩니다. 왼쪽 위 한 줄에 배터리, 재생 표시, 시간만 나옵니다.</li>
+  </ul>
+    <section class="film">
+    <h3>화봉 선박 정비소</h3>
+    <div class="pair">
+      <article>
+        <video controls playsinline preload="none" poster="y2k_b7.jpg" src="y2k_b7.mp4" aria-label="화봉 선박 정비소 필터 1안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>1안</h4>
+          <p class="made">낡은 y2k 캠코더</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="cam_b7.jpg" src="cam_b7.mp4" aria-label="화봉 선박 정비소 필터 2안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>2안</h4>
+          <p class="made">캠코더로 다시 돌려 보는 화면</p>
+        </div>
+      </article>
+    </div>
+    </section>
+    <section class="film">
+    <h3>강변 선박 도색 공장</h3>
+    <div class="pair">
+      <article>
+        <video controls playsinline preload="none" poster="y2k_c8.jpg" src="y2k_c8.mp4" aria-label="강변 선박 도색 공장 필터 1안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>1안</h4>
+          <p class="made">낡은 y2k 캠코더</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="cam_c8.jpg" src="cam_c8.mp4" aria-label="강변 선박 도색 공장 필터 2안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>2안</h4>
+          <p class="made">캠코더로 다시 돌려 보는 화면</p>
+        </div>
+      </article>
+    </div>
+    </section>
+    <section class="film">
+    <h3>화봉 수산물 창고</h3>
+    <div class="pair">
+      <article>
+        <video controls playsinline preload="none" poster="y2k_b2.jpg" src="y2k_b2.mp4" aria-label="화봉 수산물 창고 필터 1안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>1안</h4>
+          <p class="made">낡은 y2k 캠코더</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="cam_b2.jpg" src="cam_b2.mp4" aria-label="화봉 수산물 창고 필터 2안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>2안</h4>
+          <p class="made">캠코더로 다시 돌려 보는 화면</p>
+        </div>
+      </article>
+    </div>
+    </section>
+    <section class="film">
+    <h3>수사 제외 장면</h3>
+    <div class="pair">
+      <article>
+        <video controls playsinline preload="none" poster="y2k_removed.jpg" src="y2k_removed.mp4" aria-label="수사 제외 장면 필터 1안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>1안</h4>
+          <p class="made">낡은 y2k 캠코더</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="cam_removed.jpg" src="cam_removed.mp4" aria-label="수사 제외 장면 필터 2안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>2안</h4>
+          <p class="made">캠코더로 다시 돌려 보는 화면</p>
+        </div>
+      </article>
+    </div>
+    </section>
+    <section class="film">
+    <h3>엔딩 크레딧 v2</h3>
+    <p class="intro">글이 옆에서 잘리지 않도록 화면을 줄여 넣었습니다.</p>
+    <div class="pair">
+      <article>
+        <video controls playsinline preload="none" poster="y2k_credits.jpg" src="y2k_credits.mp4" aria-label="엔딩 크레딧 v2 필터 1안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>1안</h4>
+          <p class="made">낡은 y2k 캠코더</p>
+        </div>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="cam_credits.jpg" src="cam_credits.mp4" aria-label="엔딩 크레딧 v2 필터 2안 영상, 소리 있음"></video>
+        <div class="text">
+          <h4>2안</h4>
+          <p class="made">캠코더로 다시 돌려 보는 화면</p>
+        </div>
+      </article>
+    </div>
+    </section>
+  </div>
 
   <footer>
   <p class="models">장소별 장면 속 모델(모두 <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a>, 색을 고치고 일부를 잘라 사용): <a href="https://sketchfab.com/3d-models/9d49bea56f3049dbb952b2eede39e91d">Columbia River Gill Net Boat</a>, Seth Hamer · <a href="https://sketchfab.com/3d-models/c785b55867114028b592d5fbf0089d33">Boat with Paddles</a>, Friederike Gröpler · <a href="https://sketchfab.com/3d-models/2c603cab67f447d1b8ec8c9f45a30f36">Boat09</a>, grs · <a href="https://sketchfab.com/3d-models/9f43ac852cc5423d8d26badd131d0259">Old cooling unit</a>, mik.a. · <a href="https://sketchfab.com/3d-models/abfa2cf5257b499abfe717c24d49f81c">Rusted Carwreck</a>, laszlog · <a href="https://sketchfab.com/3d-models/0323b1df8d364c5e9227489b8c0cbcda">RandomLab 020 Abandoned VOLVO</a>, rajatonvimma · <a href="https://sketchfab.com/3d-models/0e44906698d74142a58cd90addbba927">RUSTY TRUCK</a>, randombug · <a href="https://sketchfab.com/3d-models/cd9a5677626f4b648a4a3b1e0d9ca5b9">Truck Trailer</a>, cmitche1 · <a href="https://sketchfab.com/3d-models/0d8ffd5078ca428cb4d7f737f1f836c8">Chatham Dockyard Winch 1</a>, artfletch · <a href="https://sketchfab.com/3d-models/c573303be1f04e0c94cfa245c2f2ddcf">Construction truck</a>, Montassar-f · <a href="https://sketchfab.com/3d-models/e8699f75c5c74eceba6084a0205daba4">Rowing Boat (Yal-6)</a>, Zende</p>
   <p class="models">수사 제외 장면과 화봉 선박 정비소 장면 속 손 모델: <a href="https://sketchfab.com/3d-models/6083d82580074ef8a18209646096a12d">Man hand low poly model</a>, Gulgolet, <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a>, 자세와 피부를 고쳐 사용</p>
   </footer>
+
+  <nav class="pager" aria-label="페이지 이동">
+    <a href="#1" aria-label="1페이지, 완성본과 후보">1</a>
+    <a href="#2" aria-label="2페이지, 앞으로 만들 것">2</a>
+    <a href="#3" aria-label="3페이지, 캠코더 필터 비교">3</a>
+  </nav>
 </main>
 <script>
   // 한 영상을 재생하면 나머지는 멈춘다.
   const all = [...document.querySelectorAll('video')];
   all.forEach(v => v.addEventListener('play', () => all.forEach(o => { if (o !== v) o.pause(); })));
+  // 맨 밑의 숫자로 페이지를 옮긴다. 주소 끝에 #2, #3을 붙이면 그 페이지가 바로 열린다.
+  const pages = [...document.querySelectorAll('.page')], links = [...document.querySelectorAll('.pager a')];
+  function show() {
+    const n = Math.max(0, links.findIndex(a => a.getAttribute('href') === location.hash));
+    all.forEach(v => v.pause());
+    pages.forEach((p, i) => { p.hidden = i !== n; });
+    links.forEach((a, i) => i === n ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', show);
+  show();
 </script>
 </body>
 </html>
